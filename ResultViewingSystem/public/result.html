@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+    <link rel="stylesheet" href="./css/result.css">
+</head>
+<body>
+    <nav>
+        <button id="downloadBtn">Download Mark Sheet</button>
+    </nav>
+    <div class="container">
+        <div class="details">
+            <div class="row">
+                <div class="studentName">
+                    <span class="studentNameKey boldKey">Name:</span>
+                    <span class="studentNameValue  value">Tom Dick Harry</span>
+                </div>
+                <div class="studentSeatNo">
+                    <span class="studentSeatNoKey boldKey">Seat No:</span>
+                    <span class="studentSeatNoValue value">0123456789</span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="motherName">
+                    <span class="motherNameKey boldKey">Mother's Name:</span>
+                    <span class="motherNameValue value">Mother</span>
+                </div>
+                <div class="dob">
+                    <span class="dobKey boldKey">Date of Birth:</span>
+                    <span class="dobValue value">DD/MM/YYYY</span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="studentClass">
+                    <span class="studentClassKey boldKey">Std/Div:</span>
+                    <span class="studentClassValue value">X-B</span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="rollNo">
+                    <span class="rollNoKey boldKey">Roll No:</span>
+                    <span class="rollNoKey value">01</span>
+                </div>
+            </div>
+        </div>
+        <div class="markSheet">
+            <table>
+                <tr class="headingRow">
+                    <th class="subCodeCol">Subject Code</th>
+                    <th class="subNameCol">Subject Name</th>
+                    <th class="obMarksCol">Marks Obtained</th>
+                    <th class="maxMarksCol">Maximum Marks</th>
+                    <th class="gradeCol">Grade</th>
+                </tr>
+                <tr class="dataRow">
+                    <td class="subCodeCol">01</td>
+                    <td class="subNameCol">English</td>
+                    <td class="obMarksCol">90</td>
+                    <td class="maxMarksCol">100</td>
+                    <td class="gradeCol">E</td>
+                </tr>
+                <tr class="totalRow">
+                    <td class="totalBox subCodeCol" colspan="2">Total</td>
+                    <td class="totObtained obMarksCol">468</td>
+                    <td class="totMaxMarks maxMarksCol">500</td>
+                    <td class="totGrades gradeCol"></td>
+                </tr>
+            </table>
+            <div class="row">
+                <div class="percentage">
+                    <span class="percentageKey boldKey">Percentage:</span>
+                    <span class="percentageValue value">93.6%</span>
+                </div>
+                <div class="grade">
+                    <span class="gradeKey boldKey">Grade Obtained:</span>
+                    <span class="gradeValue value">E</span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="gradeScale">
+                    <span class="gradeCol"><span class="gradeScaleKey"><strong>E </strong></span><span class="gradeScaleValue">>=90% <em>Excellent;</em></span></span>
+                    <span class="gradeCol"><span class="gradeScaleKey"><strong>A+ </strong></span><span class="gradeScaleValue">80-89% <em>Very Good;</em></span></span>
+                    <span class="gradeCol"><span class="gradeScaleKey"><strong>A </strong></span><span class="gradeScaleValue">70-79% <em>Good;</em></span></span>
+                    <span class="gradeCol"><span class="gradeScaleKey"><strong>B </strong></span><span class="gradeScaleValue">55-69% <em>Average;</em></span></span>
+                    <span class="gradeCol"><span class="gradeScaleKey"><strong>C </strong></span><span class="gradeScaleValue">40-54% <em>Below Average;</em></span></span>
+                    <span class="gradeCol"><span class="gradeScaleKey"><strong>D</strong></span><span class="gradeScaleValue">35-39% <em>Poor;</em></span></span>
+                    <span class="gradeCol"><span class="gradeScaleKey"><strong>F </strong></span><span class="gradeScaleValue"> &lt;35% <em>Poor</em></span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

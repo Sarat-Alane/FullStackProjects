@@ -1,0 +1,60 @@
+In public folder
+    Create html public files (html, css, assets)
+npm init -> package.json and package-lock.json
+
+In src folder
+    create app.js
+    require important modules -> express, express-session, bodyParser, ejs, fs, path
+    initialize PORT
+    create express app
+    serve static files in app.use(static, "path")
+
+
+            create /models
+            create /views
+            create /controllers
+            create /config
+            create /routes
+
+            (In MySQL) => Create table schema
+
+            In /config
+                create database.js
+                require mysql2
+                create mysql.pool and export the pool (enables multiple connection to database at same time)
+
+    setup views in app.set()
+    setup routes in app.use()  
+
+    <!--    app.js config Complete  -->
+    <!--    Folder Structure Complete   -->
+
+
+
+    In /models
+    create respective model.js files for each table, define all the operations to be performed on a individual table in a single respective model.js file
+    export all the functions (operations to be performed) on the model
+
+
+
+    In /controller
+    create respective controller.js file for each model. In each respective controller.js file, define object with methods, each method defines the function to be performed, and what body.req inputs are to be passed to the model, what results are to be taken from the model and passed to the view/static webpage
+    export the controller object
+    Also create a redirection.controller which handles simple redirections without any use of models(data tables)
+
+
+
+    In /views
+    Define the templates, introduce the js objects where data is to be fetched from models via controllers for displaying dynamic data based on conditions and states
+    Access the dynamic data objects from controllers (controllers export/pass the data along with render method)
+
+
+
+    In /routes
+    Define all the routing, for all the get and post requests redirecting to the respective controllers along with the controller.method based on operation requirement
+
+
+
+
+
+Points to Add -> oAuth middleware, .env

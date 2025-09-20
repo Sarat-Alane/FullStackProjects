@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student Entry</title>
+    <link rel="stylesheet" href="./css/studentEntry.css">
+</head>
+<body>
+    <nav>
+        <button id="flogout-btn">Log Out</button>
+    </nav>
+    <h2>Enter Student Details</h2>
+    <div class="container">
+        <form action="/addStudentInfo" method="post">
+            <div class="nameSection formRow">
+                <div class="colSection">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" name="fname" id="firstName">
+                </div>
+
+                <div class="colSection">
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" name="lname" id="lastName">
+                </div>
+
+                <div class="colSection">
+                    <label for="fatherName">Father's Name:</label>
+                    <input type="text" name="mname" id="fatherName">
+                </div>
+
+            </div>
+            <div class="motherNameSection formRow">
+                <div class="colSection">
+                    <label for="motherName">Mother's Name:</label>
+                    <input type="text" name="mothername" id="motherName">
+                </div>
+                <div class="colSection"></div>
+                <div class="colSection"></div>
+            </div>
+            <div class="dobSection formRow">
+                <div class="colSection">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" name="dob" id="dob">
+                </div>
+                <div class="colSection"></div>
+                <div class="colSection"></div>
+            </div>
+            <div class="classInfoSection formRow">
+                <div class="colSection">
+                    <label for="seatNo">Seat No:</label>
+                    <input type="number" name="seatno" id="seatNo">
+                </div>
+
+                <div class="colSection">
+                    <label for="division">Division:</label>
+                    <input type="text" name="division" id="division">
+                </div>
+
+                <div class="colSection">
+                    <label for="rollNo">Roll No:</label>
+                    <input type="number" name="rollno" id="rollNo">
+                </div>
+
+            </div>
+            <div class="formBtn">
+                <button type="reset" class="secondaryBtn">Clear</button>
+                <button type="submit" class="primaryBtn">Next</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

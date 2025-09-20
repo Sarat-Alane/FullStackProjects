@@ -1,0 +1,43 @@
+Home Page has two options (index.html)
+Faculty Login for Editing Student Marks
+Student Login for accessing Marks
+
+User - Faculty
+Faculty Login Page (Missing)
+Faculty Home Page - (faculty.html) => Table Structure Incomplete
+Add Student Details - (studentInfo.html)
+Add Student Marks - (studentMarks.html)
+
+User - Student
+Student Login - (within index.html)
+Student Result Page - (result.html) => Complete
+
+EJS Part -> facilty.html, result.html
+
+MySQL Tables - 
+
+Database Name -> RMSP (Result Management System Project)
+
+Subjects -> SubjectCode, SubjectName
+Faculty -> FacultyID, FacultyName, FacultyPassword
+StudentInfo -> SeatNo, FName, MiName, Lname, MName, Std, Div, RollNo, DoB
+StudentMarks -> Maths, Science, SS, Lang1, Lang2Option, Lang2, Lang3Option, Lang3, ElectiveOption, Elective
+
+
+
+models
+facultyModel - post Credentials
+
+studentModel - post Student Info while allotting marks, get student info while accessing MarkSheet
+
+marksModel - post Student Marks while grading, get student marks for MarkSheet
+
+subjectModel - get subject code while getting marksheet
+
+views
+result.html
+faculty.html
+studentMarks.html
+
+
+Controllers

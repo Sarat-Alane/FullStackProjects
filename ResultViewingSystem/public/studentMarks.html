@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student Entry</title>
+    <link rel="stylesheet" href="./css/studentEntry.css">
+</head>
+<body>
+    <nav>
+        <button id="flogout-btn">Log Out</button>
+    </nav>
+    <h2>Enter Student Marks</h2>
+    <div class="container">
+        <div class="studentBrief">
+            <span class="briefName">Student Name: XYZ</span>
+            <spa class="briefSeatNo">Seat No: 123</span>
+        </div>
+        <form action="">
+            <div class="primarySection formRow">
+                <div class="colSection">
+                    <label for="mathsMarks">Maths:</label>
+                    <input type="number" name="" id="mathsMarks">
+                </div>
+                
+                <div class="colSection">
+                    <label for="scienceMarks">Science:</label>
+                    <input type="number" name="" id="scienceMarks">
+                </div>
+
+                <div class="colSection">
+                    <label for="ssMarks">Social Sciences:</label>
+                    <input type="number" name="" id="ssMarks">
+                </div>
+            </div>
+
+            <div class="languageSection formRow">
+                <div class="primaryLanguage colSection">
+                    <label>First Language:</label>
+                    <select>
+                        <option selected>English</option>
+                    </select>
+                    <input type="hidden" name="" value="english">
+                    <input type="number" name="" id="">
+                </div>
+                <div class="secondaryLanguage colSection">
+                    <label for="language2">Second Language:</label>
+                    <select name="" id="language2">
+                        <option value="" selected hidden>Select</option>
+                        <option value="hindi">Hindi</option>
+                        <option value="marathi">Marathi</option>
+                    </select>
+                    <input type="number" name="" id="">
+                </div>
+                <div class="tertiaryLanguage colSection">
+                    <label for="language3">Third Language:</label>
+                    <select name="" id="language3">
+                        <option value="" selected hidden>Select</option>
+                        <option value="sanskrit">Sanskrit</option>
+                        <option value="french">French</option>
+                        <option value="german">German</option>
+                        <option value="spanish">Spanish</option>
+                    </select>
+                    <input type="number" name="" id="">
+                </div>
+            </div>
+            <div class="elective formRow">
+                <div class="colSection">
+                    <label for="electiveSubject">Elective Subject:</label>
+                    <select name="" id="electiveSubject">
+                        <option value="" selected hidden>Select</option>
+                        <option value="arts">Arts</option>
+                        <option value="drama">Drama</option>
+                        <option value="music">Music</option>
+                        <option value="pEd">P. Edu</option>
+                    </select>
+                    <input type="number" name="" id="">
+                </div>
+                <div class="colSection"></div>
+                <div class="colSection"></div>
+            </div>
+            <div class="formBtn">
+                <button class="secondaryBtn">Back</button>
+                <button type="submit" class="primaryBtn">Submit Entry</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+
+
+
+
+To display data on Faculty Home Page
+
+select I.seatno, concat_ws(" ", I.fname, I.mname, I.lname), M.percentage, M.grade from studentinfo I Inner Join studentmarks M ON I.seatno = M.seatno;

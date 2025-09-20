@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100vw;
+}
+
+nav {
+    width: 100%;
+    padding: 4px 20px;
+    box-sizing: border-box;
+    margin: 0;
+    background-color: #e0e0e0;
+    box-shadow: 0px 0px 8px 2px rgba(0, 0, 0, 0.4);
+}
+
+#flogout-btn {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    padding: 12px 20px;
+    background-color: rgb(255, 59, 59);
+    color: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#flogout-btn:hover {
+    background-color: rgb(225, 37, 37);
+}
+
+.faculty-action {
+    width: 60%;
+    margin: 20px 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#searchbar {
+    display: block;
+    width: 80%;
+    padding: 16px 20px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+#addStudentBtn {
+    display: block;
+    padding: 16px 32px;
+    background-color: #00be49;
+    color: white;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#addStudentBtn:hover {
+    background-color: #00a000;
+}
+
+#addStudentBtn a {
+    text-decoration: none;
+    color: white;
+}
+
+.studentEntries {
+    width: 96%;
+    margin: auto;
+}
+
+.studentEntries>table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+td, th {
+    border-bottom: 2px solid black;
+    border-right: 2px solid black;
+    padding: 8px; /* optional, for spacing */
+}
+
+th {
+    border-top: 2px solid black;
+}
+
+.seatNoCol {
+    border-left: 2px solid black;
+}

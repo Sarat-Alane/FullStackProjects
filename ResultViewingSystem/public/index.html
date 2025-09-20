@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <nav>
+        <button id="flogin-btn">Faculty Login</button>
+    </nav>
+
+    <div class="facultyLoginModal">
+        <div class="modalWrapper animate">
+            <form action="/facultyLogin" method="post">
+                <span class="modalTitle">
+                    Faculty Login
+                </span>
+                <div class="modalInput">
+                    <input type="text" name="facultyID" id="facultyID" required>
+                    <label for="facultyID">Faculty ID:</label>
+                </div>
+                <div class="modalInput">
+                    <input type="number" name="facultyPassword" id="facultyPass" required>
+                    <label for="facultyPass">Password:</label>
+                </div>
+                <div class="modalBtn">
+                    <button type="submit" id="continueBtn">Log In</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <span id="page-title">View your marks</span>
+        <div class="form-section">
+            <span id="form-title">Enter your details</span>
+            <form action="/getResult" method="post">
+                <div class="input-section">
+                    <input type="text" name="studentSeatNo" id="student-seatno" required>
+                    <label for="student-seatno" class="form-label">Seat No:</label>
+                </div>
+                <div class="input-section">
+                    <input type="text" name="studentPassword" id="student-password" required>
+                    <label for="student-password">Password:</label>
+                </div>
+                <div class="form-btn">
+                    <button type="submit" id="submit-btn">View Results</button>
+                    <button type="reset" id="reset-btn">Clear</button>
+                </div>
+                <div class="instructions">
+                    <span class="instruction-set">Student Password consists of Student's Roll Number and Birthday -
+                        ##DDMMYY</span>
+                    <span class="instruction-set">Eg. If Student's Roll Number is 08 and Birthday is 22-November, 2004;
+                        then password is:</span>
+                    <span class="instruction-set"><strong>08221104</strong></span>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script src="./js/modal.js"></script>
+</body>
+
+</html>

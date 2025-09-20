@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty | Home</title>
+    <link rel="stylesheet" href="/css/faculty.css">
+</head>
+<body>
+    <nav>
+        <form action="/" method="get">
+            <button id="flogout-btn">Log Out</button>
+        </form>
+    </nav>
+    <div class="faculty-action">
+        <input type="text" name="search" id="searchbar" placeholder="Search Student Entry">
+        <button id="addStudentBtn"><a href="/studentInfo">Add New Entry</a></button>
+    </div>
+    <div class="studentEntries">
+        <table>
+            <tr class="headingRow">
+                <th class="seatNoCol">Seat No.</th>
+                <th class="nameCol">Student Name</th>
+                <th class="marksCol">Marks (%)</th>
+                <th class="gradeCol">Grade</th>
+                <th class="editCol">Edit Entry</th>
+                <th class="deleteCol">Delete Entry</th>
+            </tr>
+            <% studentEntries.forEach(element => { %>
+            <tr class="dataRow">
+                <td class="seatNoCol"><%= element.SeatNo %></td>
+                <td class="nameCol"><%= element.Name %></td>
+                <td class="marksCol"><%= element.percentage%></td>
+                <td class="gradeCol"><%= element.grade%></td>
+                <td class="editCol"><button>Edit Entry</button></td>
+                <td class="deleteCol"><button>Delete Entry</button></td>
+            </tr>
+            <% }); %>
+        </table>
+    </div>
+</body>
+</html>
